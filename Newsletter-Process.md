@@ -1,0 +1,30 @@
+# Content Ideas
+
+Here are some examples of ways to come up with ideas for content for the Project Mushroom newsletter:
+
+## Project Mushroom / Spore Social discussions
+
+- Identify a public post about an event being run by a Project Mushroom member. (It's recommended to check in with the poster as a courtesy even though the post is public.)
+- Find a thread written by a Project Mushroom member; write a brief summary and quick bio of the author and link to the thread
+- Most frequent hashtags / most discussed posts
+
+## Call to Action
+
+- How to get involved in Project Mushroom / Spore Social
+
+# Creating the Newsletter
+
+## Accessing Ghost
+
+- Go to the Ghost admin login page: https://account.ghost.org/signin
+- The Project Mushroom site address is newsletters.projectmushroom.xyz
+- Sign in with the same account you used to sign up for the Project Mushroom newsletter
+- If you need admin access contact Francis L 
+
+## Drafting the Newsletter
+
+- In Ghost, go to "Posts" in the lefthand navigation menu and create a new post
+- The titles typically take the format "Topic 1 + Topic 2: Project Mushroom's Latest"
+- Typical order of sections is: Topic 1, Sponsored Content (if any), Topic 2, Call to Action
+
+## Reviewing and Sending the Newsletter
