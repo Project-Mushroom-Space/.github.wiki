@@ -28,3 +28,11 @@ Here are some examples of ways to come up with ideas for content for the Project
 - Typical order of sections is: Topic 1, Sponsored Content (if any), Topic 2, Call to Action
 
 ## Reviewing and Sending the Newsletter
+
+
+# Resources
+
+Project Mushroom Feature Image:
+![pm_banner](https://github.com/Project-Mushroom-Space/.github/assets/117548397/e80c2c65-1dcd-4eab-8bd0-98f9ddccb1d3)
+
+
