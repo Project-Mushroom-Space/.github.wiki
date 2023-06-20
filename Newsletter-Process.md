@@ -24,6 +24,7 @@ Here are some examples of ways to come up with ideas for content for the Project
 ## Drafting the Newsletter
 
 - In Ghost, go to "Posts" in the lefthand navigation menu and create a new post
+- Don't forget to upload the Feature Image, which is the "Project Mushroom" banner in the Resources section of this page.
 - The titles typically take the format "Topic 1 + Topic 2: Project Mushroom's Latest"
 - Typical order of sections is: Topic 1, Sponsored Content (if any), Topic 2, Call to Action
 
