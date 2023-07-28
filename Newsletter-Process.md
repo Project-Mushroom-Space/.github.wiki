@@ -72,7 +72,7 @@ This is just a rough outline right now, for a "crash course" identifying the key
 
 1. Logging in to the Project Mushroom Ghost admin account
 1. Creating a draft post
-1. Adding the boilerplate image + alt text
+1. Adding the feature image + alt text
 1. Changing the post settings (e.g. adding a co-author)
 1. Adding and formatting text
 1. Saving the draft and accessing it again to continue working on it
