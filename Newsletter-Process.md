@@ -66,5 +66,22 @@ Project Mushroom is a Mastodon-based social network focused on climate and socia
 
 Project Mushroom recently became independent of its former parent company, Currently Weather Service, and is now fully led by the community. Paid subscriptions to this newsletter now go 100% to funding Project Mushroom expenses, which are primarily server costs. If you have the means, please consider joining the 159 other supporters who help us keep the lights on!
 
+# Ghost Training [WORK-IN-PROGRESS]
+
+This is just a rough outline right now, for a "crash course" identifying the key steps to cover in order to create and send a newsletter
+
+1. Logging in to the Project Mushroom Ghost admin account
+1. Creating a draft post
+1. Adding the boilerplate image + alt text
+1. Changing the post settings (e.g. adding a co-author)
+1. Adding and formatting text
+1. Saving the draft and accessing it again to continue working on it
+1. Adding images and alt text
+1. Adding divider lines
+1. Previewing the page
+1. Sending a newsletter to a test account
+
+
+
 
 
