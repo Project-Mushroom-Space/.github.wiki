@@ -2,7 +2,7 @@ Project Mushroom is funded by contributions from our community. In the interest 
 
 # Account history
 
-Note: this table is still a work in progress, as it does not contain any transactions prior to July 27, 2023. All amounts listed are in USD.
+Note: this table is still a work in progress, as it does not contain any transactions prior to July 24, 2023. All amounts listed are in USD.
 
 | Date | Transaction type | Amount | Description |
 | ---- | ---------------- | ------ | ----------- |
@@ -14,6 +14,10 @@ Note: this table is still a work in progress, as it does not contain any transac
 
 
 The current balance of the transactions listed above is ****$1,405.96****
+
+# Budgetary policies
+
+* [PROPOSED] Expenses incurred in currencies other than USD will be reimbursed based on the exchange rate on the day that the expense was paid.
 
 # Who to contact
 
