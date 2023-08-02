@@ -10,10 +10,11 @@ Note: this table is still a work in progress, as it does not contain any transac
 | July 24, 2023 | Expense | -$12.08 | Mailgun account fee |
 | July 27, 2023 | Revenue | $1,497.69 | Paid newsletter subscriptions for the period Apr 25, 2023 - July 27, 2023 |
 | July 31, 2023 | Expense | -$46.20 | Reimbursement to Francis L -- server costs for newsletter for May, 2023. Invoice 458620105 |
-| July 31, 2023 | Expense | -$45.53 | Reimbursement to Francis L -- server costs for newsletter for June, 2023. Invoice 460908177 | 
+| July 31, 2023 | Expense | -$45.53 | Reimbursement to Francis L -- server costs for newsletter for June, 2023. Invoice 460908177 |
+| August 1, 2023 | Expense | -$45.18 | Reimbursement to Francis L -- server costs for newsletter for July, 2023. Invoice 462394746 |
 
 
-The current balance of the transactions listed above is ****$1,405.96****
+The current balance of the transactions listed above is ****$1,360.78****
 
 # Budgetary policies
 
