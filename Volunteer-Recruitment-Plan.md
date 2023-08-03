@@ -5,7 +5,7 @@
 | | Newsletter | Re-branding | Server maintenance |  
 | ----- | ----- | ----- | ----- |
 | Tasks we are recruiting for | Writing / assembling newsletter content; editing and publishing newsletter | Design a new logo that moves us away from the logo that is similar to Currently's; make the Mastodon site consistent with the Project Mushroom brand | Assist with maintaining the Project Mushroom servers | 
-| Contact point | Craig S. | Sam N. | Francis L. |
+| Contact point | Craig S. | Sam N. | TBD |
 | Estimated time commitment | 2-3 hours per newsletter (twice monthly; will rotate assignments among volunteers) | **TBD** | **TBD** |
 | Skills volunteers will need | English writing and/or editing skills | Brand design and/or front-end web development | **TBD** |
 | Onboarding steps | Add to Slack channel; add to Ghost as either a Contributor or Editor; Introduction to Ghost **TODO** Confirm that these access levels don't access to the e-mail list| Add to Slack channel; **TBD** | Add to Slack channel; **TBD** |
