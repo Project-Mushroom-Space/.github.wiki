@@ -19,7 +19,7 @@ The current balance of the transactions listed above is ****1,323.98****
 
 # Budgetary policies
 
-* [PROPOSED] Expenses incurred in currencies other than USD will be reimbursed based on the exchange rate on the day that the expense was paid.
+* Expenses incurred in currencies other than USD will be reimbursed based on the exchange rate on the day that the expense was paid.
 
 # Who to contact
 
