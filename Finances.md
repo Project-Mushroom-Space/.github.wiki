@@ -15,7 +15,7 @@ Note: this table is still a work in progress, as it does not contain any transac
 | August 6, 2023 | Expense | -$36.80 | Reimbursement to Craig S -- Mailgun fees for July, 2023. Invoice 47617374 |
 
 
-The current balance of the transactions listed above is ****1,323.98****
+The current balance of the transactions listed above is ****$1,323.98****
 
 # Budgetary policies
 
