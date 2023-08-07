@@ -8,12 +8,13 @@ Review this list of any specific topics that have been identified for upcoming n
 
 | Date created | Deadline to post? | Topic | Contact |
 | ------------ | ----------------- | ----- | ------- |
-| July 28, 2023 | No hard deadline, but the sooner the better | Transparency of PM Finances | Craig Sloss |
+| August 6, 2023 | No hard deadline, but the sooner the better | Summary of August 6 Q&A Session | Craig / Sam N. / Meg |
 | July 3, 2023 | NA | Explain how to follow hashtags on Mastodon | Sam Nabi |
 
 
 ## Project Mushroom / Spore Social discussions
 
+- Activist initiatives with specific calls to action (petitions, mutual aid, etc.) 
 - Recruit authors from the PM Community to write guest posts
 - Identify a public post about an event being run by a Project Mushroom member. (It's recommended to check in with the poster as a courtesy even though the post is public.) 
 - Find a thread written by a Project Mushroom member; write a brief summary and quick bio of the author and link to the thread
