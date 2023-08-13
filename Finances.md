@@ -13,9 +13,10 @@ Note: this table is still a work in progress, as it does not contain any transac
 | July 31, 2023 | Expense | -$45.53 | Reimbursement to Francis L -- server costs for newsletter for June, 2023. Invoice 460908177 |
 | August 1, 2023 | Expense | -$45.18 | Reimbursement to Francis L -- server costs for newsletter for July, 2023. Invoice 462394746 |
 | August 6, 2023 | Expense | -$36.80 | Reimbursement to Craig S -- Mailgun fees for July, 2023. Invoice 47617374 |
+| August 13, 2023 | Expense | -$153.16 | Reimbursement to Craig S -- Azure costs for July, 2023. Invoice G027442123|
 
 
-The current balance of the transactions listed above is ****$1,323.98****
+The current balance of the transactions listed above is ****$1,170.82****
 
 # Budgetary policies
 
