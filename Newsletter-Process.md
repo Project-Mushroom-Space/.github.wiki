@@ -8,7 +8,6 @@ Review this list of any specific topics that have been identified for upcoming n
 
 | Date created | Deadline to post? | Topic | Contact |
 | ------------ | ----------------- | ----- | ------- |
-| August 6, 2023 | No hard deadline, but the sooner the better | Summary of August 6 Q&A Session | Craig / Sam N. / Meg |
 | July 3, 2023 | NA | Explain how to follow hashtags on Mastodon | Sam Nabi |
 
 
@@ -63,9 +62,13 @@ Suggested Alt text: "Project Mushroom" in black text on a yellow background next
 ## Boilerplate Closing Section
 
 How to get involved in Project Mushroom:
-Project Mushroom is a Mastodon-based social network focused on climate and social justice. With over 1,400 monthly active users, we are one of the biggest activist communities on Mastodon. If you're not in the space yet, you can [click here for an in-depth guide](https://docs.google.com/document/d/1_GyxrjvucjnTgXkNGcvc1fxznctRgufJgCe7LPHth2w/edit?ref=newsletters.projectmushroom.xyz) on how to get started on either our projectmushroom.social or spore.social servers.
+Project Mushroom is a Mastodon-based social network focused on climate and social justice. With over TBD monthly active users, we are one of the biggest activist communities on Mastodon. If you're not in the space yet, you can [click here for an in-depth guide](https://docs.google.com/document/d/1_GyxrjvucjnTgXkNGcvc1fxznctRgufJgCe7LPHth2w/edit?ref=newsletters.projectmushroom.xyz) on how to get started on either our projectmushroom.social or spore.social servers.
 
-Project Mushroom recently became independent of its former parent company, Currently Weather Service, and is now fully led by the community. Paid subscriptions to this newsletter now go 100% to funding Project Mushroom expenses, which are primarily server costs. If you have the means, please consider joining the 159 other supporters who help us keep the lights on!
+Project Mushroom recently became independent of its former parent company, Currently Weather Service, and is now fully led by the community. Paid subscriptions to this newsletter now go 100% to funding Project Mushroom expenses, which are primarily server costs. We've recently added the option to [make a one-time contribution](https://checkout.stripe.com/c/pay/cs_live_a13lEdl5aaeHLU2dPTpPrjESA4rSzN9rIHOzJvmwL5IxwVAL1UutkS00PK#fidkdWxOYHwnPyd1blppbHNgWjA0SDVwR2ZGVFJpSW5rfUozQXJXcDxBPVZwUERxcVJzRG5Lc1NgY2RfNlFIUmAxUEJ0QXxRfWdAampRZldSRjVLUUhBMkpEMkxPfXVpaWNhcz1NPWF1dmBjNTVKc248c1c9bCcpJ3VpbGtuQH11anZgYUxhJz8nM2pAYFN1Y0o8YGBOZGo9Y1xcJ3gl) as well. If you have the means, please consider joining the 190 other supporters who help us keep the lights on!
+
+## Numbers of supporters
+
+To update the number of supporters in the "Closing Section," a Project Team member with access to Stripe can filter records for "Total spend > 0" and count the number of people in the report. This ensures that we include members who have made one-time contributions or who have previously contributed, but do not have active paid subscriptions in Ghost.
 
 # Ghost Training [WORK-IN-PROGRESS]
 
