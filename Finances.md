@@ -14,9 +14,14 @@ Note: this table is still a work in progress, as it does not contain any transac
 | August 1, 2023 | Expense | -$45.18 | Reimbursement to Francis L -- server costs for newsletter for July, 2023. Invoice 462394746 |
 | August 6, 2023 | Expense | -$36.80 | Reimbursement to Craig S -- Mailgun fees for July, 2023. Invoice 47617374 |
 | August 13, 2023 | Expense | -$153.16 | Reimbursement to Craig S -- Azure costs for July, 2023. Invoice G027442123|
+| August 14, 2023 | Expense | -$49.00 | Toot.io hosting fee |
+| August 17, 2023 | Expense | -$34.91 | Toot.io hosting fee |
+| August 21, 2023 | Expense | -$35.00 | Annual credit card fee * |
 
 
-The current balance of the transactions listed above is ****$1,170.82****
+The current balance of the transactions listed above is ****$1,051.91****
+
+* Annual card fee is reimbursed if total annual spend on the card is above $1000
 
 # Budgetary policies
 
