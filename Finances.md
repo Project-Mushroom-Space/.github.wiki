@@ -18,9 +18,9 @@ Note: this table is still a work in progress, as it does not contain any transac
 | August 17, 2023 | Expense | -$34.91 | Toot.io hosting fee |
 | August 21, 2023 | Expense | -$35.00 | Annual credit card fee * |
 | August 28, 2023 | Revenue | $539.25 | Paid newsletter subscriptions for the period July 28, 2023 - August 24, 2023 |
+| September 10, 2023 | Expense | -$557.74 | Reimbursement to Craig S -- Azure costs for August, 2023.|
 
-
-The current balance of the transactions listed above is ****$1,591.16****
+The current balance of the transactions listed above is ****$1,033.42****
 
 * Annual card fee is reimbursed if total annual spend on the card is above $1000
 
