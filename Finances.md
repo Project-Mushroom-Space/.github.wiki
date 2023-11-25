@@ -30,10 +30,14 @@ Note: this table is still a work in progress, as it does not contain any transac
 | October 14, 2023 | Expense | -$128.00 | Toot.io (Mastodon server) costs for September, 2023 |
 | October 19, 2023 | Expense | -$34.16 | NameCheap (Top-level domain) |
 | October 24, 2023 | Revenue | $411.73 | Paid newsletter subscriptions for the period September 25, 2023 - October 24, 2023 |
-
+| November 1, 2023 | Expense | -$42.76 | DigitalOcean (newsletter server) costs for October, 2023 |
+| November 1, 2023 | Expense | -$35.00 | Mailgun costs for October, 2023 |
+| November 14, 2023 | Expense | -$128.00 | Toot.io (Mastodon server) costs for October, 2023 |
+| November 24, 2023 | Expense | -$190.94 | Reimbursement to Craig S -- Azure costs for October, 2023 |
+| November 24, 2023 | Revenue | TBD | Paid newsletter subscriptions for the period October 25, 2023 - November 24, 2023 |
  
 
-The current balance of the transactions listed above is ****$1305.38****
+The current balance of the transactions listed above is ****$908.68****
 
 * Annual card fee is reimbursed if total annual spend on the card is above $1000
 
