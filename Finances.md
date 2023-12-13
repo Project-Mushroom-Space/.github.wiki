@@ -34,10 +34,12 @@ Note: this table is still a work in progress, as it does not contain any transac
 | November 1, 2023 | Expense | -$35.00 | Mailgun costs for October, 2023 |
 | November 14, 2023 | Expense | -$128.00 | Toot.io (Mastodon server) costs for October, 2023 |
 | November 24, 2023 | Expense | -$190.94 | Reimbursement to Craig S -- Azure costs for October, 2023 |
-| November 24, 2023 | Revenue | TBD | Paid newsletter subscriptions for the period October 25, 2023 - November 24, 2023 |
+| November 24, 2023 | Revenue | $3401.32 | Paid newsletter subscriptions for the period October 25, 2023 - November 24, 2023 |
+| November 28, 2023 | Expense | -$31.01 | Newsletter subscription refund |
+| December 12, 2023 | Expense | -$125.44 | Reimbursement to Craig S -- Azure costs for November, 2023 |
  
 
-The current balance of the transactions listed above is ****$908.68****
+The current balance of the transactions listed above is ****$4,153.55****
 
 * Annual card fee is reimbursed if total annual spend on the card is above $1000
 
