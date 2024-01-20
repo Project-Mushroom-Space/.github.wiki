@@ -41,15 +41,20 @@ Note: this table is still a work in progress, as it does not contain any transac
 | December 2, 2023 | Expense | -$35.00 | Mailgun costs for November, 2023 |
 | December 14, 2023 | Expense | -$128.00 | Toot.io (Mastodon server) costs for November, 2023 |
 | December 24, 2023 | Revenue | $1274.29 | Paid newsletter subscriptions for the period November 25, 2023 - December 24, 2023 |
+| December 31, 2023 | Expense | -$42.76 | DigitalOcean (newsletter server) costs for December, 2023 |
+| January 2, 2024 | Expense | -$35.00 | Mailgun costs for December, 2023 |
+| January 14, 2024 | Expense | -$128.00 | Toot.io (Mastodon server) costs for December, 2023 |
  
 
-The current balance of the transactions listed above is ****$5,222.08****
+The current balance of the transactions listed above is ****$5,016.32****
 
 * Annual card fee is reimbursed if total annual spend on the card is above $1000
 
 # Budgetary policies
 
 * Expenses incurred in currencies other than USD will be reimbursed based on the exchange rate on the day that the expense was paid.
+
+* Expenses are allocated to the year during which the expense was incurred, even if it was paid in January of the subsequent year.
 
 # Who to contact
 
