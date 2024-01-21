@@ -41,7 +41,8 @@ NOTE: If featuring a post from an individual who has both spore.social and proje
 - In Ghost, go to "Posts" in the lefthand navigation menu and create a new post
 - Don't forget to upload the Feature Image, which is the "Project Mushroom" banner in the Resources section of this page.
 - The titles typically take the format "Topic 1 + Topic 2: Project Mushroom's Latest"
-- Typical order of sections is: Topic 1, Sponsored Content (if any), Topic 2, Closing Section (see Resources section below for an example)
+- Typical order of sections is: Topic 1, Topic 2, Chanterelle Chatter (number), Closing Section (see Resources section below for an example)
+- To add headers between sections, start a new paragraph, hover the mouse over the left margin until a "+" button appears. Press the button and select "Header"
 - Add a divider, and then a short biography for the curator / editor of the newsletter. Italicize the text, and provide a 2-3 sentence bio: who are they, what is their connection to Project Mushroom, what is an interesting project they are working on?
 
 ## Reviewing and Sending the Newsletter
@@ -61,10 +62,12 @@ Suggested Alt text: "Project Mushroom" in black text on a yellow background next
 
 ## Boilerplate Closing Section
 
-How to get involved in Project Mushroom:
+(In small headline font): How to get involved in Project Mushroom
+
+(In paragraph font):
 Project Mushroom is a Mastodon-based social network focused on climate and social justice. With over TBD monthly active users, we are one of the biggest activist communities on Mastodon. If you're not in the space yet, you can [click here for an in-depth guide](https://docs.google.com/document/d/1_GyxrjvucjnTgXkNGcvc1fxznctRgufJgCe7LPHth2w/edit?ref=newsletters.projectmushroom.xyz) on how to get started on either our projectmushroom.social or spore.social servers.
 
-Project Mushroom recently became independent of its former parent company, Currently Weather Service, and is now fully led by the community. Paid subscriptions to this newsletter now go 100% to funding Project Mushroom expenses, which are primarily server costs. We've recently added the option to [make a one-time contribution](https://checkout.stripe.com/c/pay/cs_live_a13lEdl5aaeHLU2dPTpPrjESA4rSzN9rIHOzJvmwL5IxwVAL1UutkS00PK#fidkdWxOYHwnPyd1blppbHNgWjA0SDVwR2ZGVFJpSW5rfUozQXJXcDxBPVZwUERxcVJzRG5Lc1NgY2RfNlFIUmAxUEJ0QXxRfWdAampRZldSRjVLUUhBMkpEMkxPfXVpaWNhcz1NPWF1dmBjNTVKc248c1c9bCcpJ3VpbGtuQH11anZgYUxhJz8nM2pAYFN1Y0o8YGBOZGo9Y1xcJ3gl) as well. If you have the means, please consider joining the 190 other supporters who help us keep the lights on!
+Project Mushroom recently became independent of its former parent company, Currently Weather Service, and is now fully led by the community. Paid subscriptions to this newsletter now go 100% to funding Project Mushroom expenses, which are primarily server costs. We've recently added the option to [make a one-time contribution](https://buy.stripe.com/6oEeVpfO9eeKao8fYY) as well. If you have the means, please consider joining the 199 other supporters who help us keep the lights on!
 
 ## Numbers of supporters
 
