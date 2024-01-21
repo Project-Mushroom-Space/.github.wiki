@@ -6,9 +6,12 @@ Here are some examples of ways to come up with ideas for content for the Project
 
 Review this list of any specific topics that have been identified for upcoming newsletters, which may be time-sensitive. Add items to this list if you become aware of a topic that needs to be in a future newsletter.
 
-| Date created | Deadline to post? | Topic | Contact |
+| Date created | Deadline to post? | Topic | Details |
 | ------------ | ----------------- | ----- | ------- |
-| July 3, 2023 | NA | Explain how to follow hashtags on Mastodon | Sam Nabi |
+| January 21, 2024 | NA | Creator spotlight: The Fire These Times | https://buy.stripe.com/6oEeVpfO9eeKao8fYY |
+| December 13, 2023 | NA | Alt text: why is it important, best practices, how frequently do we use it | There is an account that regularly posts comparisons of alt-text frequency among instances | 
+| January 21, 2024 | NA | Creator spotlight: Rewilding Magazine | https://spore.social/@rewildingmag |
+
 
 
 ## Project Mushroom / Spore Social discussions
