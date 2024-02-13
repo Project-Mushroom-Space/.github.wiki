@@ -4,7 +4,7 @@
 
 ### Moderators
 
-Current moderators: **Sam N.** (@crimini@spore.social / @crimini@projectmushroom.social) and **Violet M.** (@violet@projectmushroom.social)
+Current moderators: **Sam N.** ([@crimini@spore.social](https://spore.social/@crimini) / [@crimini@projectmushroom.social](https://projectmushroom.social/@crimini)) and **Violet M.** ([@violet@projectmushroom.social](https://projectmushroom.social))
 
 - Review and respond to moderation reports on spore.social and projectmushroom.social
 - Proactively scan posts for content or behaviour that goes against our rules, inform and educate members via DM
