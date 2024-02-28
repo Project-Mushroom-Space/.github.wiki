@@ -33,6 +33,7 @@ Project Mushroom is funded by contributions from our community. In the interest 
 Operating fund as of February 25, 2024
 
 | Description | Amount | 
+| ----------- | ------ |
 | Starting balance | $5,016.32 |
 | Revenue | $944.56 |
 | Honoraria | -$100.00 |
