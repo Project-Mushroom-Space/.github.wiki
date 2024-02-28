@@ -54,11 +54,11 @@ Note: due to timing of newsletter subscription contributions, the reserve fund w
 
 * Project Mushroom will separate its account into an Operating Fund (for usual expenses) and a Reserve Fund (for the purpose of maintaining basic functionality in the event that revenues decrease). 
 
-** The target size of the Reserve Fund will be set at an amount equal to two years of "Tech Stack" expenses. 
+    - The target size of the Reserve Fund will be set at an amount equal to two years of "Tech Stack" expenses. 
 
-** Provided average monthly revenue exceeds one month of Tech Stack expenses, the Operating Fund may borrow from the Reserve Fund for the purpose of adjusting for uneven timing of annual newsletter subscription revenue.
+    - Provided average monthly revenue exceeds one month of Tech Stack expenses, the Operating Fund may borrow from the Reserve Fund for the purpose of adjusting for uneven timing of annual newsletter subscription revenue.
 
-** In situations where average monthly revenue drops below one month of Tech Stack expenses, expenses unrelated to the Tech Stack will be suspended, and the Reserve Fund may be used to pay for Tech Stack expenses.
+    - In situations where average monthly revenue drops below one month of Tech Stack expenses, expenses unrelated to the Tech Stack will be suspended, and the Reserve Fund may be used to pay for Tech Stack expenses.
 
 # Who to contact
 
