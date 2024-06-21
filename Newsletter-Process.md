@@ -71,7 +71,7 @@ Suggested Alt text: "Project Mushroom" in black text on a yellow background next
 (In paragraph font):
 Project Mushroom is a Mastodon-based social network focused on climate and social justice. With over TBD monthly active users, we are one of the biggest activist communities on Mastodon. If you're not in the space yet, you can [click here for an in-depth guide](https://docs.google.com/document/d/1_GyxrjvucjnTgXkNGcvc1fxznctRgufJgCe7LPHth2w/edit?ref=newsletters.projectmushroom.xyz) on how to get started on either our projectmushroom.social or spore.social servers.
 
-Project Mushroom recently became independent of its former parent company, Currently Weather Service, and is now fully led by the community. Paid subscriptions to this newsletter now go 100% to funding Project Mushroom expenses, which are primarily server costs. We've recently added the option to [make a one-time contribution](https://buy.stripe.com/6oEeVpfO9eeKao8fYY) as well. If you have the means, please consider joining the 199 other supporters who help us keep the lights on!
+Project Mushroom recently became independent of its former parent company, Currently Weather Service, and is now fully led by the community. Paid subscriptions to this newsletter now go 100% to funding Project Mushroom expenses, which are primarily server costs and honoraria for moderators. We've recently added the option to [make a one-time contribution](https://buy.stripe.com/6oEeVpfO9eeKao8fYY) as well. If you have the means, please consider joining the 199 other supporters who help us keep the lights on!
 
 ## Numbers of supporters
 
