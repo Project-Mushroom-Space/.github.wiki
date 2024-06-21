@@ -8,9 +8,10 @@ Review this list of any specific topics that have been identified for upcoming n
 
 | Date created | Deadline to post? | Topic | Details |
 | ------------ | ----------------- | ----- | ------- |
-| January 21, 2024 | NA | Creator spotlight: The Fire These Times | https://buy.stripe.com/6oEeVpfO9eeKao8fYY |
-| December 13, 2023 | NA | Alt text: why is it important, best practices, how frequently do we use it | There is an account that regularly posts comparisons of alt-text frequency among instances | 
-| January 21, 2024 | NA | Creator spotlight: Rewilding Magazine | https://spore.social/@rewildingmag |
+| March 25, 2024 | NA | Creator spotlight: Dragonfly | https://spore.social/@dragonfly |
+| June 21, 2024 | NA | Chanterelle Chatter | Feature #books and #bookstodon hashtags |
+| June 21, 2024 | NA | Chanterelle Chatter | Feature #conservation and #biodiversity hashtags |
+| June 21, 2024 | NA | Creator Spotlight | Feature @raemariz work under the #writerscoffeeclub hashtag |
 
 
 
