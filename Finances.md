@@ -30,20 +30,20 @@ Project Mushroom is funded by contributions from our community. In the interest 
 
 # Actual year-to-date expenditures
 
-Operating fund as of May 24, 2024
+Operating fund as of July 24, 2024
 
 | Description | Amount | 
 | ----------- | ------ |
 | Starting balance | $5,016.32 |
-| Revenue | $1,957.28 |
-| Honoraria | -$1,356.90 |
-| One-time fees for service | -$309.55 |
-| Tech stack | -$823.04 |
+| Revenue | $2,444.84 |
+| Honoraria | -$1,982.62 |
+| One-time fees for service | -$618.62 |
+| Tech stack | -$1,234.56 |
 | Reserve transfer | -$2,569.12 |
 | | -------- |
-| <b>Balance</b> | <b>$1,914.99</b> | 
+| <b>Balance</b> | <b>$1,056.24</b> | 
 
-Reserve fund balance as of May 24, 2024 is <b>$2,569.12</b>
+Reserve fund balance as of July 24, 2024 is <b>$2,569.12</b>
 
 Note: due to timing of newsletter subscription contributions, the reserve fund will be established at 50% of its value at the start of the year, and the remaining 50% will be reserved at the end of the year.
 
