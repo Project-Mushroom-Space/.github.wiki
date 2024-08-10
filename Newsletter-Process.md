@@ -9,7 +9,7 @@ Review this list of any specific topics that have been identified for upcoming n
 | Date created | Deadline to post? | Topic | Details |
 | ------------ | ----------------- | ----- | ------- |
 | March 25, 2024 | NA | Creator spotlight: Dragonfly | https://spore.social/@dragonfly |
-| June 21, 2024 | NA | Chanterelle Chatter | Feature #books and #bookstodon hashtags |
+| June 21, 2024 | NA | Chanterelle Chatter | Feature #compostodon, #growyourown, and #bloomscrolling hashtags |
 | June 21, 2024 | NA | Chanterelle Chatter | Feature #conservation and #biodiversity hashtags |
 | June 21, 2024 | NA | Creator Spotlight | Feature @raemariz work under the #writerscoffeeclub hashtag |
 
