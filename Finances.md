@@ -35,15 +35,15 @@ Operating fund as of September 25, 2024
 | Description | Amount | 
 | ----------- | ------ |
 | Starting balance | $5,016.32 |
-| Revenue | $3,233.52 |
-| Honoraria | -$2,918.27 |
+| Revenue | $5,728.64 |
+| Honoraria | -$3,232.79 |
 | One-time fees for service | -$618.62 |
-| Tech stack | -$1,956.38 |
+| Tech stack | -$2,162.14 |
 | Reserve transfer | -$2,569.12 |
 | | -------- |
-| <b>Balance</b> | <b>$187.45</b> | 
+| <b>Balance</b> | <b>$1</b> | 
 
-Reserve fund balance as of October 25, 2024 is <b>$2,569.12</b>
+Reserve fund balance as of November 25, 2024 is <b>$2,162.29</b>
 
 Note: due to timing of newsletter subscription contributions, the reserve fund will be established at 50% of its value at the start of the year, and the remaining 50% will be reserved at the end of the year.
 
