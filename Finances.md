@@ -22,7 +22,7 @@ Project Mushroom is funded by contributions from our community. In the interest 
 | Domain name registration | Tech stack | $104.54 |
 | E-mail sending platform | Tech stack | $420.00 |
 | Newsletter hosting | Tech stack | $513.12 |
-| Moderation | Honoraria | $1,236 |
+| Moderation | Honoraria | $1,296 |
 | Tool development + core maintenance | Honoraria | $1,236 | 
 | Newsletter contributors | Honoraria | $412 |
 | | | -------- |
