@@ -1,34 +1,37 @@
 Project Mushroom is funded by contributions from our community. In the interest of transparency, here is how we're spending your money.
 
-# 2024 Budget
+# 2025 Budget
 
 ## Revenue
 
 | Description | Amount |
 | ----------- | ------ |
-| Opening balance | $5,016.32 |
-| Monthly newsletter subscriptions (estimate) | $3,561.30 |
-| Annual newsletter subscriptions (estimate) | $4,129.34 |
+| Opening balance | -$42.05 |
+| Reserve adjustment | $590.92 |
+| Newsletter subscriptions (estimate) | $3,691.00 |
+| Direct contributions (e-transfers) | $1,800.00 |
+| New newsletter subscriptions | $240.00 |
 |  | -------- |
-| <b>Total</b> | <b>$12,706.96<b> |
+| <b>Total</b> | <b>$6,279.87<b> |
 
 ## Expenses
 
 | Description | Category | Amount |
 | ----------- | -------- | ------ | 
-| Mastodon server hosting | Tech stack | $1,536.00 |
-| Domain name registration | Tech stack | $100.00 |
+| Mastodon server hosting | Tech stack | $1,261.00 |
+| Domain name registration | Tech stack | $104.54 |
 | E-mail sending platform | Tech stack | $420.00 |
 | Newsletter hosting | Tech stack | $513.12 |
-| Moderation | Honoraria | $2,400 |
-| Tool development + core maintenance | Honoraria | $1,200 | 
-| New logo and visual identity | Honoraria | $1,000 |
-| Basic functionality reserve | Reserve | $5,138.24 |
+| Moderation | Honoraria | $1,236 |
+| Tool development + core maintenance | Honoraria | $1,236 | 
+| Newsletter contributors | Honoraria | $412 |
 | | | -------- |
-| <b> Total </b> | | $12,307.36 |
+| <b> Total </b> | | $5,242.66 |
 
 
-# Actual year-to-date expenditures
+# Past expenditures 
+
+## 2024 
 
 Operating fund as of December 31, 2024
 
