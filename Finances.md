@@ -37,16 +37,16 @@ Operating fund as of June 30, 2025
 | Description | Amount | 
 | ----------- | ------ |
 | Starting balance | -$42.05 |
-| Revenue | $2,084.44 |
-| Interfund transfers * | $590.92 |
-| Honoraria | -$1,268.03 |
-| Tech stack | -$1,109.56 |
+| Revenue | $2,372.19 |
+| Interfund transfers * | $577.72 |
+| Honoraria | -$1,479.41 |
+| Tech stack | -$1,290.87 |
 | | -------- |
-| <b>Balance</b> | <b>$255.72</b> | 
+| <b>Balance</b> | <b>$137.58</b> | 
 
-Reserve fund balance as of June 30, 2025 is <b>$4,547.32</b>
+Reserve fund balance as of July 31, 2025 is <b>$4,560.52</b>
 
-* Due to a reduction in server costs, because the size of our reserve is equal to 2 years of tech stack expenditures, we now only need to keep $4,547.32 in reserve, which has freed up $590.92 for operating expenditures.
+* Due to a reduction in server costs, because the size of our reserve is equal to 2 years of tech stack expenditures, we now only need to keep $4,560.52 in reserve, which has freed up $577.72 for operating expenditures.
 
 # Past expenditures 
 
