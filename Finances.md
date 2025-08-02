@@ -32,7 +32,7 @@ Numbers for honoraria and fees include transaction fees associated with those pa
 
 # 2025 Actual Expenditures
 
-Operating fund as of June 30, 2025
+Operating fund as of July 31, 2025
 
 | Description | Amount | 
 | ----------- | ------ |
