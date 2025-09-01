@@ -41,6 +41,7 @@ Operating fund as of August 31, 2025
 | Interfund transfers * | $479.72 |
 | Honoraria | -$1,690.47 |
 | Tech stack | -$1,472.78 |
+| Other fees | -$49.00 |
 | | -------- |
 | <b>Balance</b> | <b>$-29.44</b> | 
 
