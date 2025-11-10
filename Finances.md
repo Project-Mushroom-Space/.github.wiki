@@ -32,20 +32,20 @@ Numbers for honoraria and fees include transaction fees associated with those pa
 
 # 2025 Actual Expenditures
 
-Operating fund as of September 30, 2025
+Operating fund as of October 31, 2025
 
 | Description | Amount | 
 | ----------- | ------ |
 | Starting balance | -$42.05 |
-| Revenue | $3,032.89 |
+| Revenue | $3,297.11 |
 | Interfund transfers * | $479.72 |
-| Honoraria | -$1,901.79 |
-| Tech stack | -$1,654.69 |
+| Honoraria | -$2,113.01 |
+| Tech stack | -$1,978.32 |
 | Other fees | -$49.00 |
 | | -------- |
-| <b>Balance</b> | <b>$-134.92</b> | 
+| <b>Balance</b> | <b>$-405.55</b> | 
 
-Reserve fund balance as of September 30, 2025 is <b>$4,658.52</b>
+Reserve fund balance as of October 31, 2025 is <b>$4,658.52</b>
 
 * Due to a reduction in server costs, because the size of our reserve is equal to 2 years of tech stack expenditures, we now only need to keep $4,658.52 in reserve, which has freed up $479.72 for operating expenditures.
 
