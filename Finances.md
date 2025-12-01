@@ -37,13 +37,13 @@ Operating fund as of November 30, 2025
 | Description | Amount | 
 | ----------- | ------ |
 | Starting balance | -$42.05 |
-| Revenue | $4.656.53 |
+| Revenue | $4,656.53 |
 | Interfund transfers * | $479.72 |
 | Honoraria | -$2,324.46 |
 | Tech stack | -$2,160.23 |
 | Other fees | -$49.00 |
 | | -------- |
-| <b>Balance</b> | <b>$560.51.55</b> | 
+| <b>Balance</b> | <b>$560.51</b> | 
 
 Reserve fund balance as of November 30, 2025 is <b>$4,658.52</b>
 
