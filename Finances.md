@@ -1,34 +1,52 @@
 Project Mushroom is funded by contributions from our community. In the interest of transparency, here is how we're spending your money.
 
-# 2025 Budget
+# 2026 Preliminary Budget
 
 ## Revenue
 
 | Description | Amount |
 | ----------- | ------ |
-| Opening balance | -$42.05 |
-| Reserve adjustment | $590.92 |
-| Newsletter subscriptions (estimate) | $3,691.00 |
+| Opening balance | $992.86 |
+| Newsletter subscriptions (estimate) | $2,948.20 |
 | Direct contributions (e-transfers) | $1,800.00 |
-| New newsletter subscriptions | $240.00 |
+| New newsletter subscriptions | $0.00 |
 |  | -------- |
-| <b>Total</b> | <b>$6,279.87<b> |
+| <b>Total</b> | <b>$5,741.06<b> |
 
 ## Expenses
 
 | Description | Category | Amount |
 | ----------- | -------- | ------ | 
-| Mastodon server hosting | Tech stack | $1,261.00 |
-| Domain name registration | Tech stack | $104.54 |
+| Mastodon server hosting | Tech stack | $1,236.00 |
+| Domain name registration | Tech stack | $141.72 |
 | E-mail sending platform | Tech stack | $420.00 |
-| Newsletter hosting | Tech stack | $513.12 |
-| Moderation | Honoraria | $1,296 |
-| Tool development + core maintenance | Honoraria | $1,236 | 
-| Newsletter contributors | Honoraria | $412 |
+| Newsletter hosting | Tech stack | $526.92 |
+| Moderation | Honoraria | $1,308 |
+| Tool development + core maintenance | Honoraria | $1,248 | 
+| Newsletter contributors | Honoraria | $0 |
+| Reserve adjustment | Interfund transfer | $88.76 |
+| Credit card fee | Other | $49.00 |
 | | | -------- |
-| <b> Total </b> | | $5,242.66 |
+| <b> Total </b> | | $5,018.40 |
 
 Numbers for honoraria and fees include transaction fees associated with those payments.
+
+# 2026 Actual Expenditures
+
+Operating fund as of January 31, 2026
+
+| Description | Amount | 
+| ----------- | ------ |
+| Starting balance | $992.86 |
+| Revenue | $344.39 |
+| Interfund transfers | -$88.76 |
+| Honoraria | -$214.31 |
+| Tech stack | -$181.91 |
+| Other fees | $0.00 |
+| | -------- |
+| <b>Balance</b> | <b>$852.86</b> | 
+
+Reserve fund balance as of January 31, 2025 is <b>$4,747.28</b>
 
 # 2025 Actual Expenditures
 
@@ -67,6 +85,26 @@ Operating fund as of December 31, 2024
 | <b>Balance</b> | <b>-$42.05</b> | 
 
 Reserve fund balance as of December 31, 2024 is <b>$5,138.24</b>
+
+## 2025
+
+Operating fund as of December 31, 2025
+
+| Description | Amount | 
+| ----------- | ------ |
+| Starting balance | -$42.05 |
+| Revenue | $5,485.25 |
+| Interfund transfers * | $479.72 |
+| Honoraria | -$2,538.92 |
+| Tech stack | -$2,342.14 |
+| Other fees | -$49.00 |
+| | -------- |
+| <b>Balance</b> | <b>$992.86</b> | 
+
+Reserve fund balance as of December 31, 2025 is <b>$4,658.52</b>
+
+* Due to a reduction in server costs, because the size of our reserve is equal to 2 years of tech stack expenditures, we now only need to keep $4,658.52 in reserve, which has freed up $479.72 for operating expenditures.
+
 
 # Budgetary policies
 
