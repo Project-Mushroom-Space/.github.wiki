@@ -2,6 +2,8 @@ Project Mushroom is funded by contributions from our community. In the interest 
 
 # 2026 Preliminary Budget
 
+This draft budget is based on rolling forward the 2025 budget.
+
 ## Revenue
 
 | Description | Amount |
