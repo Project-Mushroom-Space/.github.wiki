@@ -2,7 +2,7 @@ Project Mushroom is funded by contributions from our community. In the interest 
 
 # 2026 Preliminary Budget
 
-This draft budget is based on rolling forward the 2025 budget.
+This draft budget is based on rolling forward the 2025 budget, with adjustments for anticipated changes in revenue / cost.
 
 ## Revenue
 
@@ -23,8 +23,8 @@ This draft budget is based on rolling forward the 2025 budget.
 | Domain name registration | Tech stack | $141.72 |
 | E-mail sending platform | Tech stack | $420.00 |
 | Newsletter hosting | Tech stack | $526.92 |
-| Moderation | Honoraria | $1,308 |
-| Tool development + core maintenance | Honoraria | $1,248 | 
+| Moderation | Honoraria | $1,308.00 |
+| Tool development + core maintenance | Honoraria | $1,248.00 | 
 | Newsletter contributors | Honoraria | $0 |
 | Reserve adjustment | Interfund transfer | $88.76 |
 | Credit card fee | Other | $49.00 |
