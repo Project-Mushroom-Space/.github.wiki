@@ -35,20 +35,20 @@ Numbers for honoraria and fees include transaction fees associated with those pa
 
 # 2026 Actual Expenditures
 
-Operating fund as of August 31, 2026
+Operating fund as of September 30, 2026
 
 | Description | Amount | 
 | ----------- | ------ |
 | Starting balance | $992.86 |
-| Revenue | $2,261.52 |
+| Revenue | $2,500.35 |
 | Interfund transfers | -$88.76 |
-| Honoraria | -$1,720.45 |
-| Tech stack | -$1,455.28 |
+| Honoraria | -$1,937.49 |
+| Tech stack | -$1,637.19 |
 | Other fees | -$49.00 |
 | | -------- |
-| <b>Balance</b> | <b>-$59.11</b> | 
+| <b>Balance</b> | <b>-$219.23</b> | 
 
-Reserve fund balance as of August 31, 2026 is <b>$4,747.28</b>
+Reserve fund balance as of September 30, 2026 is <b>$4,747.28</b>
 
 # 2025 Actual Expenditures
 
